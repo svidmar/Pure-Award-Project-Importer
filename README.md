@@ -6,7 +6,7 @@ Import awards and projects into Pure from Excel spreadsheets with ID-based perso
 
 > **Note:** This tool is optimized for bulk imports. For single entries, use Pure's native UI. Built for Aalborg University, but should work on other Pure instances. A few adjustments are required, depending on the configuration of the Pure instance to match local uri's, ID's, currencies, business logics etc. 
 
-> **👉:** Test in staging before going to production!  
+> **👉** Test in staging before going to production!  
 
 ## Features
 
@@ -16,6 +16,9 @@ Import awards and projects into Pure from Excel spreadsheets with ID-based perso
 - **Selective Creation** - Choose which rows to import with checkboxes
 - **Activity Log** - Visual log showing created/skipped/failed items with details
 - **Environment Switching** - Toggle between staging and production in the UI
+
+<img width="874" height="902" alt="Skærmbillede_2025-11-20_kl__15_32_22" src="https://github.com/user-attachments/assets/2673f88a-a58d-4e59-a137-d58adb1fc502" />
+
 
 ## Quick Start
 
